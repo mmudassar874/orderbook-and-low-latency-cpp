@@ -1,5 +1,7 @@
 ﻿# Order Book and Low-Latency C++
 
+![C++ Tests](https://github.com/mmudassar874/orderbook-and-low-latency-cpp/actions/workflows/cpp-tests.yml/badge.svg?branch=main)
+
 Public C++ order book lab focused on clean foundations for trading-system engineering.
 
 This repository demonstrates a simple tested limit order book:
