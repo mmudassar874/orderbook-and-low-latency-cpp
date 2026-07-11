@@ -73,3 +73,31 @@ Future improvements may include:
 
 **Muhammad Mudassir**  
 Self-taught quantitative trading systems developer and FinTech SaaS founder.
+
+---
+
+## Benchmark Harness
+
+This repository includes a simple benchmark executable for public-safe synthetic order book operations.
+
+It measures:
+
+- Limit order insertion
+- Market order matching
+- Active order count after matching
+- Best bid and best ask after synthetic operations
+
+Run locally:
+
+    cmake -S . -B build
+    cmake --build build
+
+On Windows with Visual Studio generator:
+
+    .\build\Debug\orderbook_benchmark.exe
+
+On single-config generators:
+
+    .\build\orderbook_benchmark.exe
+
+This is not an HFT-grade benchmark. It is an educational harness for measuring basic order book behavior and preparing future low-latency improvements.

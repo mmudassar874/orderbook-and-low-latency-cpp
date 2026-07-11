@@ -12,6 +12,9 @@ target_include_directories(orderbook_lab INTERFACE include)
 add_executable(orderbook_demo src/main.cpp)
 target_link_libraries(orderbook_demo PRIVATE orderbook_lab)
 
+add_executable(orderbook_benchmark benchmarks/order_book_benchmark.cpp)
+target_link_libraries(orderbook_benchmark PRIVATE orderbook_lab)
+
 enable_testing()
 
 add_executable(test_order_book tests/test_order_book.cpp)
